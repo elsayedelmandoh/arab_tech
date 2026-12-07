@@ -1,4 +1,4 @@
-# arab_tech
+# face-recognition-attendance-system
 
 A webcam face-recognition attendance system, in one notebook.
 
